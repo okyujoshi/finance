@@ -1,2 +1,3 @@
-User-Agent: *
-Disallow:
+# 検索エンジンにインデックスさせない（合わせて nuxt.config の x-robots-tag も使用）
+User-agent: *
+Disallow: /
